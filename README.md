@@ -37,6 +37,10 @@ PyTrades/
 *(On Days 10–12 you will also create `pytrades/` at the repository root — graduating from
 notebooks to your own importable Python package per [`projects/PACKAGE_SPEC.md`](projects/PACKAGE_SPEC.md).)*
 
+## Additional strategy research
+
+- [Bull Flag Surf strategy notebook](notebooks/Bull_Flag_Surf_Strategy.ipynb) — an offline, synthetic-data research prototype with explanations and tests. It omits required news and daily exits and is **not** a canonical or live-trading implementation. See the [technical specification](BULL_FLAG_SURF_SPECIFICATION.md) for the strategy rules, assumptions and remaining requirements.
+
 ## Quick start
 
 **Option A — as in the video:** install Anaconda, open Anaconda Navigator → Jupyter Notebook.
